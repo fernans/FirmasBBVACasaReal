@@ -1,0 +1,32 @@
+# Signing material embedded in the packaged AIR application
+dev/Firmas.app/META-INF/signatures.xml
+release/Firmas.app/META-INF/signatures.xml
+release/Firmas.app.rar
+
+# Private keys and standalone certificates (none present; defensive)
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+*.der
+
+# Keygens, cracks and serials (none present; defensive)
+keygen*.exe
+crack*.exe
+serial*.txt
+
+# Reference copies of other projects (never published)
+Copia de */
+Backup_old/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*.swo
+*~
+*.log
